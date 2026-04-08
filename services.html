@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Adaptive AI Services offers web design, AI automation, custom software, and AI enablement for small and mid-size businesses.">
+  <meta name="robots" content="index, follow">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  <title>Services — Adaptive AI Services</title>
+  <link rel="canonical" href="https://adaptiveaiservices.com/services">
+  <meta property="og:title" content="Services — Adaptive AI Services">
+  <meta property="og:description" content="Web design, AI automation, custom software, and AI enablement for small and mid-size businesses.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://adaptiveaiservices.com/services">
+  <meta property="og:image" content="https://adaptiveaiservices.com/images/goose-logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --sapphire:      #0F52BA;
+      --sapphire-dark: #0c3f8f;
+      --white:         #FFFFFF;
+      --off-white:     #F6F6F4;
+      --near-black:    #0E0E0E;
+      --text-mid:      #4A4A4A;
+      --border:        #E4E4E2;
+      --font-body:     'DM Sans', system-ui, sans-serif;
+      --font-brand:    'Cormorant Garamond', Georgia, serif;
+    }
+
+    html { font-size: 16px; -webkit-font-smoothing: antialiased; scroll-behavior: smooth; }
+    body { font-family: var(--font-body); color: var(--near-black); background: var(--white); }
+    a { text-decoration: none; color: inherit; }
+    img { display: block; width: 100%; }
+
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 52px; }
+
+    /* NAV */
+    .nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 200;
+      height: 66px; background: rgba(255,255,255,0.96);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+    }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 100%; max-width: 1180px; margin: 0 auto; padding: 0 52px;
+    }
+    .nav-logo-img {
+      height: 36px;
+      width: auto;
+      display: block;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none; font-family: var(--font-brand); font-size: 1.25rem; font-weight: 600; color: var(--sapphire); }
+    .nav-links { display: flex; align-items: center; gap: 40px; list-style: none; }
+    .nav-links a { font-size: 0.875rem; font-weight: 500; color: var(--near-black); transition: color 0.18s; }
+    .nav-links a:hover, .nav-links .active > a { color: var(--sapphire); }
+    .nav-links .nav-cta > a { font-weight: 600; color: var(--sapphire); }
+
+    /* PAGE HERO */
+    .page-hero {
+      position: relative; width: 100%; height: 56vh; min-height: 420px;
+      display: flex; align-items: flex-end; overflow: hidden;
+    }
+    .page-hero-bg { position: absolute; inset: 0; z-index: 0; }
+    .page-hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
+    .page-hero-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(4,10,28,0.80) 0%, rgba(4,10,28,0.32) 50%, rgba(4,10,28,0.08) 100%);
+    }
+    .page-hero-content { position: relative; z-index: 1; padding-bottom: 68px; }
+    .page-hero-eyebrow {
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.22em;
+      text-transform: uppercase; color: rgba(255,255,255,0.52); margin-bottom: 16px;
+    }
+    .page-hero h1 {
+      font-size: clamp(2.4rem, 5vw, 4.8rem); font-weight: 800;
+      color: var(--white); line-height: 1.04; letter-spacing: -0.03em;
+    }
+
+    /* SHARED */
+    .eyebrow {
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.22em;
+      text-transform: uppercase; color: var(--sapphire); margin-bottom: 20px;
+    }
+    .text-link {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.875rem; font-weight: 600; color: var(--sapphire);
+      border-bottom: 1.5px solid var(--sapphire); padding-bottom: 2px;
+      transition: opacity 0.18s;
+    }
+    .text-link:hover { opacity: 0.72; }
+    .btn-sapphire {
+      display: inline-block; padding: 15px 30px; background: var(--sapphire);
+      color: var(--white); font-family: var(--font-body); font-size: 0.875rem;
+      font-weight: 600; letter-spacing: 0.01em; transition: background 0.18s;
+    }
+    .btn-sapphire:hover { background: var(--sapphire-dark); }
+
+    /* INTRO */
+    .section-intro { background: var(--white); padding: 100px 0 88px; border-bottom: 1px solid var(--border); }
+    .intro-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    .intro-left h2 {
+      font-size: clamp(1.9rem, 3.5vw, 3rem); font-weight: 700;
+      letter-spacing: -0.025em; line-height: 1.1; color: var(--near-black);
+      margin-top: 16px;
+    }
+    .intro-right p {
+      font-size: 1.05rem; color: var(--text-mid); line-height: 1.72; margin-bottom: 20px;
+    }
+
+    /* SERVICE SECTIONS — alternating */
+    .service-section {
+      padding: 96px 0; border-bottom: 1px solid var(--border);
+    }
+    .service-section:nth-child(even) { background: var(--off-white); }
+    .service-section:nth-child(odd)  { background: var(--white); }
+
+    .service-layout {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start;
+    }
+    .service-layout.reverse { direction: rtl; }
+    .service-layout.reverse > * { direction: ltr; }
+
+    .service-photo { overflow: hidden; }
+    .service-photo img { width: 100%; height: 380px; object-fit: cover; display: block; }
+
+    .service-body { padding-top: 8px; }
+    .service-num {
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.2em;
+      color: var(--sapphire); margin-bottom: 18px;
+    }
+    .service-body h2 {
+      font-size: clamp(1.7rem, 2.8vw, 2.4rem); font-weight: 700;
+      letter-spacing: -0.022em; color: var(--near-black); line-height: 1.15;
+      margin-bottom: 18px;
+    }
+    .service-body p {
+      font-size: 1rem; color: var(--text-mid); line-height: 1.72; margin-bottom: 28px;
+    }
+    .service-includes h4 {
+      font-size: 0.7rem; font-weight: 700; letter-spacing: 0.18em;
+      text-transform: uppercase; color: var(--near-black); margin-bottom: 14px;
+    }
+    .service-includes ul { list-style: none; }
+    .service-includes li {
+      font-size: 0.9rem; color: var(--text-mid); line-height: 1.55;
+      padding: 10px 0; border-bottom: 1px solid var(--border);
+      display: flex; align-items: baseline; gap: 10px;
+    }
+    .service-includes li::before {
+      content: '—'; color: var(--sapphire); font-weight: 700; flex-shrink: 0;
+    }
+    .service-includes li:last-child { border-bottom: none; }
+    .service-cta { margin-top: 32px; }
+
+    /* CTA STRIP */
+    .section-cta { background: var(--off-white); padding: 100px 0; }
+    .cta-inner {
+      display: flex; align-items: center; justify-content: space-between; gap: 40px;
+    }
+    .cta-text h2 {
+      font-size: clamp(1.7rem, 2.8vw, 2.6rem); font-weight: 700;
+      letter-spacing: -0.02em; color: var(--near-black); line-height: 1.15;
+    }
+    .cta-text p { margin-top: 14px; font-size: 1rem; color: var(--text-mid); line-height: 1.6; max-width: 480px; }
+
+    /* FOOTER */
+    .footer { background: var(--near-black); padding: 72px 0 48px; }
+    .footer-top {
+      display: flex; justify-content: space-between; align-items: flex-start;
+      gap: 48px; padding-bottom: 56px; border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+    .footer-brand-name { font-family: var(--font-brand); font-size: 1.25rem; font-weight: 600; color: var(--white); }
+    .footer-tagline { margin-top: 10px; font-size: 0.85rem; color: rgba(255,255,255,0.36); line-height: 1.55; max-width: 260px; }
+    .footer-nav { display: flex; gap: 72px; }
+    .footer-col h4 { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.32); margin-bottom: 18px; }
+    .footer-col ul { list-style: none; }
+    .footer-col li { margin-bottom: 12px; }
+    .footer-col a { font-size: 0.875rem; color: rgba(255,255,255,0.60); font-weight: 400; transition: color 0.18s; }
+    .footer-col a:hover { color: var(--white); }
+    .footer-bottom { padding-top: 28px; display: flex; justify-content: space-between; align-items: center; }
+    .footer-copy, .footer-email a { font-size: 0.8rem; color: rgba(255,255,255,0.26); }
+    .footer-email a { transition: color 0.18s; }
+    .footer-email a:hover { color: rgba(255,255,255,0.58); }
+
+    @media (max-width: 1024px) {
+      .intro-grid { grid-template-columns: 1fr; gap: 40px; }
+      .service-layout, .service-layout.reverse { grid-template-columns: 1fr; direction: ltr; }
+      .cta-inner { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 768px) {
+      .container, .nav-inner { padding: 0 24px; }
+      .nav-links li:not(.nav-cta) { display: none; }
+      .footer-top { flex-direction: column; }
+      .footer-nav { gap: 40px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><img src="images/goose-logo.png" alt="Goose logo" class="nav-logo-img"><span>Adaptive AI Services</span></a>
+      <ul class="nav-links">
+        <li class="active"><a href="services.html">Services</a></li>
+        <li><a href="work.html">Our Work</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="nav-cta"><a href="contact.html">Free Consultation →</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg" aria-hidden="true">
+      <img
+        src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1600&auto=format&fit=crop&q=85"
+        alt=""
+        fetchpriority="high"
+      >
+      <div class="page-hero-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="page-hero-content">
+        <p class="page-hero-eyebrow">What We Offer</p>
+        <h1>Our Services</h1>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="section-intro">
+    <div class="container">
+      <div class="intro-grid">
+        <div class="intro-left">
+          <p class="eyebrow">Built Around Your Business</p>
+          <h2>Everything your business needs to compete in an AI-driven world</h2>
+        </div>
+        <div class="intro-right">
+          <p>We don't sell software licenses or one-size-fits-all packages. Every engagement starts with a genuine look at your business — where you're wasting time, where you're losing revenue, and where AI can create the biggest, fastest impact.</p>
+          <p>Our four service areas work independently or together, depending on where you are and where you want to go.</p>
+          <a href="contact.html" class="text-link">Start with a free consultation →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE 01 — Web Design -->
+  <section class="service-section">
+    <div class="container">
+      <div class="service-layout">
+        <div class="service-photo">
+          <img
+            src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=900&auto=format&fit=crop&q=85"
+            alt="Web design and development"
+          >
+        </div>
+        <div class="service-body">
+          <p class="service-num">01</p>
+          <h2>Web Design &amp; Development</h2>
+          <p>Your website is your hardest-working employee — it's on 24/7, it's often someone's first impression of your business, and it either builds trust or costs you customers. We build sites that do the job right.</p>
+          <p>Clean, fast, and purpose-built for conversion. No bloated templates, no endless revision cycles — just a site that represents your brand with confidence.</p>
+          <div class="service-includes">
+            <h4>What's Included</h4>
+            <ul>
+              <li>Custom design tailored to your brand and audience</li>
+              <li>Mobile-first, performance-optimized build</li>
+              <li>SEO foundations baked in from day one</li>
+              <li>Contact forms, CTA flows, and lead capture</li>
+              <li>Hosting setup and launch support</li>
+            </ul>
+          </div>
+          <div class="service-cta">
+            <a href="contact.html" class="text-link">Talk about your website →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE 02 — AI Automation -->
+  <section class="service-section">
+    <div class="container">
+      <div class="service-layout reverse">
+        <div class="service-photo">
+          <img
+            src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=900&auto=format&fit=crop&q=85"
+            alt="AI automation and workflow"
+          >
+        </div>
+        <div class="service-body">
+          <p class="service-num">02</p>
+          <h2>AI Automation</h2>
+          <p>Every business has work that eats hours without adding value — data entry, report generation, client follow-ups, scheduling, document processing. We find it and build systems that handle it automatically.</p>
+          <p>The goal isn't automation for its own sake. It's giving your team back the time to do the work that actually moves the needle.</p>
+          <div class="service-includes">
+            <h4>What's Included</h4>
+            <ul>
+              <li>Workflow audit to identify automation opportunities</li>
+              <li>Custom automation build using the right tools for your stack</li>
+              <li>Integration with your existing software (CRM, email, docs, etc.)</li>
+              <li>Testing, handoff, and team training</li>
+              <li>Ongoing support as your needs evolve</li>
+            </ul>
+          </div>
+          <div class="service-cta">
+            <a href="contact.html" class="text-link">Explore what we can automate →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE 03 — Custom Software -->
+  <section class="service-section">
+    <div class="container">
+      <div class="service-layout">
+        <div class="service-photo">
+          <img
+            src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=900&auto=format&fit=crop&q=85"
+            alt="Custom software development"
+          >
+        </div>
+        <div class="service-body">
+          <p class="service-num">03</p>
+          <h2>Custom Software</h2>
+          <p>Off-the-shelf platforms are built for everyone, which means they're built perfectly for no one. When your business has a process that generic tools can't handle, we build the tool that fits — exactly the way you need it.</p>
+          <p>From internal dashboards to client-facing portals to AI-powered tools, we scope, build, and ship software that solves the real problem.</p>
+          <div class="service-includes">
+            <h4>What's Included</h4>
+            <ul>
+              <li>Requirements scoping and architecture planning</li>
+              <li>Agile development with regular check-ins</li>
+              <li>AI and LLM integration where it adds value</li>
+              <li>Testing, deployment, and documentation</li>
+              <li>Maintenance and iteration support post-launch</li>
+            </ul>
+          </div>
+          <div class="service-cta">
+            <a href="contact.html" class="text-link">Tell us what you need built →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE 04 — AI Enablement -->
+  <section class="service-section">
+    <div class="container">
+      <div class="service-layout reverse">
+        <div class="service-photo">
+          <img
+            src="https://images.unsplash.com/photo-1531482615713-2afd69097998?w=900&auto=format&fit=crop&q=85"
+            alt="AI enablement and training"
+          >
+        </div>
+        <div class="service-body">
+          <p class="service-num">04</p>
+          <h2>AI Enablement</h2>
+          <p>Your team is your greatest competitive advantage — and AI should amplify that, not confuse or replace it. We work hands-on with your people, in their actual work, to build the confidence and habits that make AI stick.</p>
+          <p>This isn't a one-day seminar with generic slides. It's embedded guidance built around your workflows, your tools, and your team's real day-to-day.</p>
+          <div class="service-includes">
+            <h4>What's Included</h4>
+            <ul>
+              <li>Team assessment and AI readiness evaluation</li>
+              <li>Customized training built on your real deliverables</li>
+              <li>Champion identification and cohort coaching</li>
+              <li>Prompt libraries and workflow guides specific to your role types</li>
+              <li>Follow-up sessions to reinforce adoption</li>
+            </ul>
+          </div>
+          <div class="service-cta">
+            <a href="contact.html" class="text-link">Bring AI fluency to your team →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-cta">
+    <div class="container">
+      <div class="cta-inner">
+        <div class="cta-text">
+          <h2>Not sure which service fits? Start with a conversation.</h2>
+          <p>We'll spend 30 minutes learning about your business and tell you exactly where AI can help most — and how we'd approach it.</p>
+        </div>
+        <a href="contact.html" class="btn-sapphire" style="white-space:nowrap; flex-shrink:0;">
+          Book Free Consultation →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand-name">Adaptive AI Services</div>
+          <p class="footer-tagline">AI consulting and implementation for businesses that want to get ahead — and stay there.</p>
+        </div>
+        <nav class="footer-nav">
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="services.html">Web Design</a></li>
+              <li><a href="services.html">AI Automation</a></li>
+              <li><a href="services.html">Custom Software</a></li>
+              <li><a href="services.html">AI Enablement</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="work.html">Our Work</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025 Adaptive AI Services LLC. All rights reserved.</p>
+        <div class="footer-email"><a href="mailto:hello@adaptiveaiservices.com">hello@adaptiveaiservices.com</a></div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

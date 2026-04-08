@@ -1,0 +1,108 @@
+/* ============================================
+   CONTACT / CONSULTATION PAGE
+   ============================================ */
+
+.contact-layout {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: var(--space-16);
+  align-items: flex-start;
+}
+
+/* ---- Left panel: info ---- */
+.contact-info h2 {
+  font-size: clamp(1.8rem, 3vw, 2.4rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-bottom: var(--space-4);
+}
+.contact-info > p {
+  font-size: var(--text-base);
+  color: var(--color-text-light);
+  line-height: 1.75;
+  margin-bottom: var(--space-8);
+}
+
+.contact-expect {
+  display: flex; flex-direction: column; gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+.contact-expect-item {
+  display: flex; gap: var(--space-4); align-items: flex-start;
+}
+.contact-expect-icon {
+  width: 42px; height: 42px;
+  border-radius: var(--border-radius);
+  background: rgba(29, 155, 240, 0.1);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--color-primary);
+  flex-shrink: 0;
+}
+.contact-expect-item h4 { font-size: var(--text-base); font-weight: 700; margin-bottom: var(--space-1); }
+.contact-expect-item p { font-size: var(--text-sm); color: var(--color-text-light); margin: 0; line-height: 1.6; }
+
+.contact-direct {
+  padding: var(--space-5);
+  background: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-lg);
+}
+.contact-direct p { font-size: var(--text-sm); margin-bottom: var(--space-2); }
+.contact-direct a { font-weight: 600; color: var(--color-primary); font-size: var(--text-base); }
+.contact-direct a:hover { color: var(--color-primary-dark); }
+
+/* ---- Right panel: form ---- */
+.contact-form-wrap {
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-lg);
+  padding: var(--space-10);
+  box-shadow: var(--shadow-md);
+}
+.contact-form-wrap h3 {
+  font-size: var(--text-2xl);
+  font-weight: 800;
+  margin-bottom: var(--space-2);
+}
+.contact-form-wrap > p {
+  font-size: var(--text-sm);
+  color: var(--color-text-light);
+  margin-bottom: var(--space-8);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+}
+
+/* ---- Form success ---- */
+.form-success-state {
+  text-align: center;
+  padding: var(--space-10) var(--space-6);
+  display: none;
+}
+.form-success-state .success-icon {
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  background: rgba(34, 197, 94, 0.1);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--color-success);
+  margin: 0 auto var(--space-5);
+  font-size: var(--text-2xl);
+}
+.form-success-state h3 { font-size: var(--text-2xl); font-weight: 800; margin-bottom: var(--space-3); }
+.form-success-state p { color: var(--color-text-light); margin-bottom: 0; }
+
+@media (max-width: 900px) {
+  .contact-layout { grid-template-columns: 1fr; }
+  .contact-form-wrap { padding: var(--space-6); }
+  .form-row { grid-template-columns: 1fr; }
+}
+
+/* ============================================
+   FAQ MINI
+   ============================================ */
+.faq-mini { max-width: 720px; margin: 0 auto; }
+.faq-mini .accordion-item { margin-bottom: var(--space-3); }

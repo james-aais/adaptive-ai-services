@@ -1,0 +1,445 @@
+/* ============================================================
+   HOME — ALL STYLES
+   No animations. Clean, editorial, real-world feel.
+   Bird blue used boldly and prominently throughout.
+   ============================================================ */
+
+/* ============================================================
+   HERO — Full-bleed photo, bird blue overlay, white text
+   ============================================================ */
+.hero {
+  position: relative;
+  min-height: 90vh;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  padding-bottom: var(--space-24);
+}
+
+.hero-photo {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.hero-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  display: block;
+}
+.hero-photo-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(13, 122, 192, 0.72);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 780px;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 6vw, 5.2rem);
+  font-weight: 800;
+  color: #FFFFFF;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  margin-bottom: var(--space-6);
+}
+
+.hero-sub {
+  font-size: clamp(1rem, 1.8vw, 1.2rem);
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 560px;
+  line-height: 1.7;
+  margin-bottom: var(--space-8);
+}
+
+.hero-buttons {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+.btn-white-solid {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-8);
+  font-size: var(--text-base);
+  font-weight: 700;
+  background: #FFFFFF;
+  color: var(--color-primary);
+  border: 2px solid #FFFFFF;
+  border-radius: var(--border-radius);
+  text-decoration: none;
+  transition: all var(--transition);
+  line-height: 1;
+}
+.btn-white-solid:hover {
+  background: transparent;
+  color: #fff;
+}
+
+.btn-white-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-8);
+  font-size: var(--text-base);
+  font-weight: 700;
+  background: transparent;
+  color: #FFFFFF;
+  border: 2px solid rgba(255, 255, 255, 0.65);
+  border-radius: var(--border-radius);
+  text-decoration: none;
+  transition: all var(--transition);
+  line-height: 1;
+}
+.btn-white-outline:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: #fff;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .hero { min-height: 70vh; padding-bottom: var(--space-16); align-items: center; }
+  .hero-buttons { flex-direction: column; }
+}
+
+/* ============================================================
+   BIG STATEMENT — Below hero (Cornelson-style)
+   ============================================================ */
+.big-statement {
+  padding: var(--space-24) 0;
+  background: var(--color-bg);
+}
+.big-statement-inner {
+  max-width: 900px;
+}
+.big-statement h2 {
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--color-text);
+  margin-bottom: 0;
+}
+.big-statement h2 span {
+  color: var(--color-primary);
+}
+
+/* ============================================================
+   SECTION LABEL (small uppercase tag above headings)
+   ============================================================ */
+.section-label {
+  display: block;
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: var(--space-4);
+}
+
+/* ============================================================
+   SERVICES GRID — Cornelson card style
+   ============================================================ */
+.services-intro {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-20);
+  align-items: end;
+  margin-bottom: var(--space-12);
+}
+.services-intro h2 {
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin-bottom: 0;
+}
+.services-intro p {
+  font-size: var(--text-base);
+  color: var(--color-text-light);
+  line-height: 1.7;
+  margin-bottom: var(--space-6);
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-8);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-lg);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color var(--transition), box-shadow var(--transition), transform var(--transition);
+}
+.service-card:hover {
+  border-color: var(--color-primary);
+  box-shadow: 0 8px 32px rgba(29, 155, 240, 0.12);
+  transform: translateY(-3px);
+  color: inherit;
+}
+
+.service-icon-circle {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  margin-bottom: var(--space-5);
+  flex-shrink: 0;
+}
+
+.service-card h3 {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  margin-bottom: var(--space-3);
+  color: var(--color-text);
+}
+.service-card p {
+  font-size: var(--text-sm);
+  color: var(--color-text-light);
+  line-height: 1.65;
+  margin-bottom: var(--space-5);
+  flex: 1;
+}
+.service-card-arrow {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: gap var(--transition);
+}
+.service-card:hover .service-card-arrow { gap: 10px; }
+
+@media (max-width: 900px) {
+  .services-intro { grid-template-columns: 1fr; gap: var(--space-6); }
+  .services-grid { grid-template-columns: 1fr; }
+}
+
+/* ============================================================
+   BIRD BLUE SECTION — Used for stats / differentiators
+   ============================================================ */
+.section-bird-blue {
+  background: var(--color-primary);
+  padding: var(--space-20) 0;
+  color: #fff;
+}
+.section-bird-blue .section-label {
+  color: rgba(255, 255, 255, 0.65);
+}
+.section-bird-blue h2 {
+  color: #fff;
+}
+.section-bird-blue p {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: var(--space-20);
+  align-items: center;
+}
+.why-text h2 {
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  margin-bottom: var(--space-5);
+}
+.why-text p {
+  font-size: var(--text-base);
+  line-height: 1.75;
+  margin-bottom: var(--space-5);
+}
+.why-text p:last-of-type { margin-bottom: var(--space-8); }
+
+.btn-white-filled {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-7);
+  font-size: var(--text-base);
+  font-weight: 700;
+  background: #fff;
+  color: var(--color-primary);
+  border: 2px solid #fff;
+  border-radius: var(--border-radius);
+  text-decoration: none;
+  transition: all var(--transition);
+  line-height: 1.4;
+}
+.btn-white-filled:hover {
+  background: transparent;
+  color: #fff;
+}
+
+.why-points {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+.why-point {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+}
+.why-point-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  flex-shrink: 0;
+}
+.why-point h4 {
+  font-size: var(--text-base);
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: var(--space-1);
+}
+.why-point p {
+  font-size: var(--text-sm);
+  color: rgba(255, 255, 255, 0.78);
+  margin-bottom: 0;
+  line-height: 1.6;
+}
+
+@media (max-width: 900px) {
+  .why-grid { grid-template-columns: 1fr; gap: var(--space-10); }
+}
+
+/* ============================================================
+   PORTFOLIO PREVIEW — Split card
+   ============================================================ */
+.portfolio-preview-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+  transition: box-shadow var(--transition);
+}
+.portfolio-preview-card:hover {
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.1);
+}
+.portfolio-preview-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  aspect-ratio: 4/3;
+}
+.portfolio-preview-body {
+  padding: var(--space-12);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.portfolio-preview-body .badge {
+  margin-bottom: var(--space-5);
+}
+.portfolio-preview-body h3 {
+  font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: var(--space-4);
+}
+.portfolio-preview-body p {
+  color: var(--color-text-light);
+  line-height: 1.75;
+  margin-bottom: var(--space-6);
+}
+.portfolio-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-bottom: var(--space-8);
+}
+.portfolio-tag {
+  padding: var(--space-1) var(--space-3);
+  background: var(--color-bg-alt);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-full);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  color: var(--color-text-light);
+}
+
+@media (max-width: 768px) {
+  .portfolio-preview-card { grid-template-columns: 1fr; }
+  .portfolio-preview-img { aspect-ratio: 16/9; height: auto; }
+  .portfolio-preview-body { padding: var(--space-8); }
+}
+
+/* ============================================================
+   PROCESS STEPS
+   ============================================================ */
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-8);
+}
+.process-step {
+  text-align: center;
+  padding: var(--space-8);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-lg);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+.process-step:hover {
+  border-color: rgba(29, 155, 240, 0.3);
+  box-shadow: 0 8px 24px rgba(29, 155, 240, 0.08);
+}
+.process-step-num {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  color: #fff;
+  font-size: var(--text-xl);
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto var(--space-5);
+}
+.process-step h3 {
+  font-size: var(--text-lg);
+  font-weight: 700;
+  margin-bottom: var(--space-2);
+}
+.process-step p {
+  font-size: var(--text-sm);
+  color: var(--color-text-light);
+  margin-bottom: 0;
+  line-height: 1.65;
+}
+
+@media (max-width: 768px) {
+  .process-steps { grid-template-columns: 1fr; }
+}

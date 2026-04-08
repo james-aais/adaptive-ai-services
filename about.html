@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Adaptive AI Services was built on a simple belief: AI should work for your business, not the other way around. Learn about our mission and approach.">
+  <meta name="robots" content="index, follow">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  <title>About — Adaptive AI Services</title>
+  <link rel="canonical" href="https://adaptiveaiservices.com/about">
+  <meta property="og:title" content="About — Adaptive AI Services">
+  <meta property="og:description" content="Meet the team at Adaptive AI Services — operators who use AI to help businesses grow.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://adaptiveaiservices.com/about">
+  <meta property="og:image" content="https://adaptiveaiservices.com/images/goose-logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&display=swap" rel="stylesheet">
+
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --sapphire:      #0F52BA;
+      --sapphire-dark: #0c3f8f;
+      --white:         #FFFFFF;
+      --off-white:     #F6F6F4;
+      --near-black:    #0E0E0E;
+      --text-mid:      #4A4A4A;
+      --border:        #E4E4E2;
+      --font-body:     'DM Sans', system-ui, sans-serif;
+      --font-brand:    'Cormorant Garamond', Georgia, serif;
+    }
+
+    html { font-size: 16px; -webkit-font-smoothing: antialiased; scroll-behavior: smooth; }
+    body { font-family: var(--font-body); color: var(--near-black); background: var(--white); }
+    a { text-decoration: none; color: inherit; }
+    img { display: block; width: 100%; }
+    .container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 52px; }
+
+    /* NAV */
+    .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 200; height: 66px; background: rgba(255,255,255,0.96); border-bottom: 1px solid var(--border); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 100%; max-width: 1180px; margin: 0 auto; padding: 0 52px; }
+    .nav-logo-img {
+      height: 36px;
+      width: auto;
+      display: block;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none; font-family: var(--font-brand); font-size: 1.25rem; font-weight: 600; color: var(--sapphire); }
+    .nav-links { display: flex; align-items: center; gap: 40px; list-style: none; }
+    .nav-links a { font-size: 0.875rem; font-weight: 500; color: var(--near-black); transition: color 0.18s; }
+    .nav-links a:hover, .nav-links .active > a { color: var(--sapphire); }
+    .nav-links .nav-cta > a { font-weight: 600; color: var(--sapphire); }
+
+    /* PAGE HERO */
+    .page-hero { position: relative; width: 100%; height: 56vh; min-height: 420px; display: flex; align-items: flex-end; overflow: hidden; }
+    .page-hero-bg { position: absolute; inset: 0; z-index: 0; }
+    .page-hero-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
+    .page-hero-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(4,10,28,0.82) 0%, rgba(4,10,28,0.30) 50%, rgba(4,10,28,0.08) 100%); }
+    .page-hero-content { position: relative; z-index: 1; padding-bottom: 68px; }
+    .page-hero-eyebrow { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: rgba(255,255,255,0.52); margin-bottom: 16px; }
+    .page-hero h1 { font-size: clamp(2.4rem, 5vw, 4.8rem); font-weight: 800; color: var(--white); line-height: 1.04; letter-spacing: -0.03em; }
+
+    /* SHARED */
+    .eyebrow { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; color: var(--sapphire); margin-bottom: 20px; }
+    .text-link { display: inline-flex; align-items: center; gap: 6px; font-size: 0.875rem; font-weight: 600; color: var(--sapphire); border-bottom: 1.5px solid var(--sapphire); padding-bottom: 2px; transition: opacity 0.18s; }
+    .text-link:hover { opacity: 0.72; }
+    .btn-sapphire { display: inline-block; padding: 15px 30px; background: var(--sapphire); color: var(--white); font-family: var(--font-body); font-size: 0.875rem; font-weight: 600; transition: background 0.18s; }
+    .btn-sapphire:hover { background: var(--sapphire-dark); }
+
+    /* MISSION — white, editorial */
+    .section-mission { background: var(--white); padding: 112px 0; border-bottom: 1px solid var(--border); }
+    .mission-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 88px; align-items: start; }
+    .mission-left h2 { font-size: clamp(2rem, 4vw, 3.6rem); font-weight: 700; letter-spacing: -0.028em; line-height: 1.1; color: var(--near-black); margin-top: 18px; }
+    .mission-right p { font-size: 1.05rem; color: var(--text-mid); line-height: 1.75; margin-bottom: 22px; }
+    .mission-right p:last-child { margin-bottom: 0; }
+
+    /* ORIGIN — off-white */
+    .section-origin { background: var(--off-white); padding: 100px 0; border-bottom: 1px solid var(--border); }
+    .origin-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .origin-photo { overflow: hidden; }
+    .origin-photo img { width: 100%; height: 480px; object-fit: cover; }
+    .origin-body h2 { font-size: clamp(1.8rem, 3.2vw, 2.8rem); font-weight: 700; letter-spacing: -0.022em; line-height: 1.15; color: var(--near-black); margin-top: 16px; margin-bottom: 22px; }
+    .origin-body p { font-size: 1rem; color: var(--text-mid); line-height: 1.75; margin-bottom: 20px; }
+    .origin-body p:last-of-type { margin-bottom: 0; }
+
+    /* BELIEFS — white */
+    .section-beliefs { background: var(--white); padding: 100px 0; border-bottom: 1px solid var(--border); }
+    .beliefs-headline { font-size: clamp(1.8rem, 3.2vw, 2.8rem); font-weight: 700; letter-spacing: -0.022em; color: var(--near-black); margin-top: 16px; margin-bottom: 52px; }
+    .beliefs-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
+    .belief-card { background: var(--white); padding: 44px 36px 48px; }
+    .belief-num { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.2em; color: var(--sapphire); margin-bottom: 22px; }
+    .belief-card h3 { font-size: 1.15rem; font-weight: 700; color: var(--near-black); letter-spacing: -0.01em; margin-bottom: 14px; line-height: 1.25; }
+    .belief-card p { font-size: 0.9rem; color: var(--text-mid); line-height: 1.7; }
+
+    /* APPROACH PULL — photo full-bleed */
+    .section-pull { position: relative; width: 100%; min-height: 52vh; display: flex; align-items: center; overflow: hidden; }
+    .pull-bg { position: absolute; inset: 0; z-index: 0; }
+    .pull-bg img { width: 100%; height: 100%; object-fit: cover; object-position: center 60%; }
+    .pull-overlay { position: absolute; inset: 0; background: rgba(5,15,40,0.60); }
+    .pull-content { position: relative; z-index: 1; padding: 90px 0; max-width: 760px; }
+    .pull-quote { font-family: var(--font-brand); font-size: clamp(1.9rem, 3.8vw, 3.4rem); font-weight: 500; font-style: italic; color: var(--white); line-height: 1.22; margin-bottom: 24px; }
+    .pull-attr { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.46); }
+
+    /* THE TEAM — off-white, kept minimal/anonymous */
+    .section-team { background: var(--off-white); padding: 100px 0; border-bottom: 1px solid var(--border); }
+    .team-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: start; }
+    .team-left h2 { font-size: clamp(1.8rem, 3.2vw, 2.8rem); font-weight: 700; letter-spacing: -0.022em; line-height: 1.15; color: var(--near-black); margin-top: 16px; }
+    .team-left p { margin-top: 20px; font-size: 1rem; color: var(--text-mid); line-height: 1.72; }
+    .team-pillars { display: flex; flex-direction: column; gap: 2px; }
+    .team-pillar { background: var(--white); border: 1px solid var(--border); padding: 28px 32px; }
+    .team-pillar h4 { font-size: 1rem; font-weight: 700; color: var(--near-black); margin-bottom: 8px; }
+    .team-pillar p { font-size: 0.9rem; color: var(--text-mid); line-height: 1.6; }
+
+    /* CTA */
+    .section-cta { background: var(--white); padding: 100px 0; }
+    .cta-inner { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+    .cta-text h2 { font-size: clamp(1.7rem, 2.8vw, 2.6rem); font-weight: 700; letter-spacing: -0.02em; color: var(--near-black); line-height: 1.15; }
+    .cta-text p { margin-top: 14px; font-size: 1rem; color: var(--text-mid); line-height: 1.6; max-width: 480px; }
+
+    /* FOOTER */
+    .footer { background: var(--near-black); padding: 72px 0 48px; }
+    .footer-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 48px; padding-bottom: 56px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+    .footer-brand-name { font-family: var(--font-brand); font-size: 1.25rem; font-weight: 600; color: var(--white); }
+    .footer-tagline { margin-top: 10px; font-size: 0.85rem; color: rgba(255,255,255,0.36); line-height: 1.55; max-width: 260px; }
+    .footer-nav { display: flex; gap: 72px; }
+    .footer-col h4 { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(255,255,255,0.32); margin-bottom: 18px; }
+    .footer-col ul { list-style: none; }
+    .footer-col li { margin-bottom: 12px; }
+    .footer-col a { font-size: 0.875rem; color: rgba(255,255,255,0.60); transition: color 0.18s; }
+    .footer-col a:hover { color: var(--white); }
+    .footer-bottom { padding-top: 28px; display: flex; justify-content: space-between; align-items: center; }
+    .footer-copy, .footer-email a { font-size: 0.8rem; color: rgba(255,255,255,0.26); }
+    .footer-email a { transition: color 0.18s; }
+    .footer-email a:hover { color: rgba(255,255,255,0.58); }
+
+    @media (max-width: 1024px) {
+      .mission-grid, .origin-grid, .team-grid { grid-template-columns: 1fr; gap: 48px; }
+      .beliefs-grid { grid-template-columns: 1fr 1fr; }
+      .cta-inner { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 768px) {
+      .container, .nav-inner { padding: 0 24px; }
+      .nav-links li:not(.nav-cta) { display: none; }
+      .beliefs-grid { grid-template-columns: 1fr; }
+      .footer-top { flex-direction: column; }
+      .footer-nav { gap: 40px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><img src="images/goose-logo.png" alt="Goose logo" class="nav-logo-img"><span>Adaptive AI Services</span></a>
+      <ul class="nav-links">
+        <li><a href="services.html">Services</a></li>
+        <li><a href="work.html">Our Work</a></li>
+        <li class="active"><a href="about.html">About</a></li>
+        <li class="nav-cta"><a href="contact.html">Free Consultation →</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg" aria-hidden="true">
+      <img
+        src="https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=1600&auto=format&fit=crop&q=85"
+        alt=""
+        fetchpriority="high"
+      >
+      <div class="page-hero-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="page-hero-content">
+        <p class="page-hero-eyebrow">Who We Are</p>
+        <h1>About Us</h1>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION -->
+  <section class="section-mission">
+    <div class="container">
+      <div class="mission-grid">
+        <div class="mission-left">
+          <p class="eyebrow">Our Mission</p>
+          <h2>AI should work for your business. Not the other way around.</h2>
+        </div>
+        <div class="mission-right">
+          <p>There's a lot of noise around AI right now. Everyone's promising transformation. But most businesses we talk to have the same experience: they've tried tools, sat through demos, maybe run a pilot — and they're still not seeing real, measurable change.</p>
+          <p>That's the problem we built Adaptive AI Services to solve. We're not here to sell software or run workshops that produce binders and no action. We're here to build the things that actually work, in the way that actually fits your business.</p>
+          <p>Practical. Embedded. Results-first. That's the only kind of AI work we do.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORIGIN STORY -->
+  <section class="section-origin">
+    <div class="container">
+      <div class="origin-grid">
+        <div class="origin-photo">
+          <img
+            src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&auto=format&fit=crop&q=85"
+            alt="Modern professional workspace"
+          >
+        </div>
+        <div class="origin-body">
+          <p class="eyebrow">Why We Exist</p>
+          <h2>We saw a gap between the AI hype and what businesses were actually getting</h2>
+          <p>We've each spent years inside real businesses — watching organizations struggle to keep up, adopt new technology, and extract value from the tools they're investing in. We've seen what happens when technology is deployed without strategy, and when strategy is built without execution.</p>
+          <p>Adaptive AI Services was founded to bridge that gap. We combine real operator experience with deep technical capability — so we understand your business problems before we start building solutions to them.</p>
+          <p>We're a small team by design. Every engagement is founder-led. Every recommendation is one we'd stake our own business on.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT WE BELIEVE -->
+  <section class="section-beliefs">
+    <div class="container">
+      <p class="eyebrow">What We Believe</p>
+      <h2 class="beliefs-headline">The principles that shape everything we do</h2>
+      <div class="beliefs-grid">
+        <div class="belief-card">
+          <p class="belief-num">01</p>
+          <h3>People come first</h3>
+          <p>AI is a tool. Your team is the asset. Every system we build is designed to make your people more effective — not to replace or sideline them.</p>
+        </div>
+        <div class="belief-card">
+          <p class="belief-num">02</p>
+          <h3>Real work, not demos</h3>
+          <p>We don't build proof-of-concepts that live in a slide deck. We build things that run in your actual environment, with your actual data, for your actual team.</p>
+        </div>
+        <div class="belief-card">
+          <p class="belief-num">03</p>
+          <h3>Clarity before complexity</h3>
+          <p>We start every engagement by getting clear on the problem before we think about the solution. The simplest thing that works is always the right thing to build.</p>
+        </div>
+        <div class="belief-card">
+          <p class="belief-num">04</p>
+          <h3>Accountability is everything</h3>
+          <p>We tell you what we'll build, what it'll cost, and when it'll be done — and we deliver on that. No scope creep, no surprise invoices, no excuses.</p>
+        </div>
+        <div class="belief-card">
+          <p class="belief-num">05</p>
+          <h3>AI is a competitive edge — for now</h3>
+          <p>The window for businesses to get ahead using AI is open, but it won't stay open forever. The companies that act now will be the ones leading their industries in five years.</p>
+        </div>
+        <div class="belief-card">
+          <p class="belief-num">06</p>
+          <h3>Small businesses deserve big capabilities</h3>
+          <p>Enterprise-level AI shouldn't require enterprise-level budgets. We built our pricing and delivery model specifically for small and mid-size businesses.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PULL QUOTE — Yosemite photo -->
+  <section class="section-pull">
+    <div class="pull-bg" aria-hidden="true">
+      <img
+        src="https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=1800&auto=format&fit=crop&q=85"
+        alt=""
+      >
+      <div class="pull-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="pull-content">
+        <p class="pull-quote">"The businesses that figure out AI now will look back on this moment as their biggest competitive advantage."</p>
+        <p class="pull-attr">Adaptive AI Services</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE TEAM -->
+  <section class="section-team">
+    <div class="container">
+      <div class="team-grid">
+        <div class="team-left">
+          <p class="eyebrow">The Team</p>
+          <h2>Three founders. One focus.</h2>
+          <p>We're a tight-knit founding team with complementary backgrounds in technology, operations, and business development. We work directly on every engagement — no junior staff, no hand-offs, no account managers in between.</p>
+          <p style="margin-top: 16px;">When you work with Adaptive AI Services, you're working with the people who built it.</p>
+        </div>
+        <div class="team-pillars">
+          <div class="team-pillar">
+            <h4>Technology &amp; Engineering</h4>
+            <p>Deep experience building and shipping software — from web applications to AI-integrated systems. We build things that actually run in production.</p>
+          </div>
+          <div class="team-pillar">
+            <h4>Operations &amp; Process</h4>
+            <p>We've run operations inside real businesses. We know how to look at a workflow and find where the time and money are being lost.</p>
+          </div>
+          <div class="team-pillar">
+            <h4>Business Development &amp; Strategy</h4>
+            <p>We understand the business side of every decision. Our recommendations are grounded in ROI, not just technical elegance.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section-cta">
+    <div class="container">
+      <div class="cta-inner">
+        <div class="cta-text">
+          <h2>We'd love to learn about your business.</h2>
+          <p>Every engagement starts with a free 30-minute conversation. No pressure, no pitch — just an honest look at where AI can help you most.</p>
+        </div>
+        <a href="contact.html" class="btn-sapphire" style="white-space:nowrap; flex-shrink:0;">
+          Book Free Consultation →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand-name">Adaptive AI Services</div>
+          <p class="footer-tagline">AI consulting and implementation for businesses that want to get ahead — and stay there.</p>
+        </div>
+        <nav class="footer-nav">
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="services.html">Web Design</a></li>
+              <li><a href="services.html">AI Automation</a></li>
+              <li><a href="services.html">Custom Software</a></li>
+              <li><a href="services.html">AI Enablement</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="work.html">Our Work</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2025 Adaptive AI Services LLC. All rights reserved.</p>
+        <div class="footer-email"><a href="mailto:hello@adaptiveaiservices.com">hello@adaptiveaiservices.com</a></div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
